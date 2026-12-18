@@ -1,0 +1,17 @@
+{
+  "settings": {"noise_sd": 2.0, "min_weeks": 3, "adoption_target": 0.6, "stop_after_weeks": 6},
+  "pilots": [
+    {"name": "AI code review assistant", "team": "Engineering", "metric": "Pull request cycle time (hours)",
+     "better_when": "Lower", "baseline": [31, 29, 32, 30, 28, 31, 30, 29], "weekly": [24, 22, 23, 21, 22],
+     "security": "Approved", "pilot_users": 25, "active_users": 21, "hours_saved_per_month": 40,
+     "loaded_cost_per_hour": 150, "ai_cost_per_month": 1500, "setup_cost": 2000},
+    {"name": "Support ticket triage agent", "team": "Support", "metric": "Minutes per ticket",
+     "better_when": "Lower", "baseline": [14, 15, 13, 16, 14, 15, 14, 15], "weekly": [13, 12, 13],
+     "security": "Approved", "pilot_users": 8, "active_users": 4, "hours_saved_per_month": 30,
+     "loaded_cost_per_hour": 80, "ai_cost_per_month": 400, "setup_cost": 3000},
+    {"name": "Research notes summarizer", "team": "Quant research", "metric": "Hours on literature review per week",
+     "better_when": "Lower", "baseline": [12, 13, 11, 12, 14, 12, 11, 13], "weekly": [11, 12, 12, 11, 13, 12],
+     "security": "Pending", "pilot_users": 6, "active_users": 5, "hours_saved_per_month": 4,
+     "loaded_cost_per_hour": 200, "ai_cost_per_month": 900, "setup_cost": 1500}
+  ]
+}
